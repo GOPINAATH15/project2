@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  header {
+    background-image: url(E:\project 2\images\image.png);
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 10px;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  nav ul li {
+    margin-left: 20px;
+  }
+  
+  nav ul li:first-child {
+    margin-left: 0;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .hero {
+    background-image: url('https://source.unsplash.com/1600x900/?education');
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .hero-content {
+    text-align: center;
+  }
+  
+  .hero h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+  
+  .hero button {
+    background-color: #fff;
+    color: #333;
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .featured-courses {
+    padding: 80px 20px;
+    text-align: center;
+  }
+  
+  .featured-courses h2 {
+    font-size: 48px;
+    margin-bottom: 40px;
+  }
+  
+  .course-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+  
+  .course-card {
+    background-color: #f4f4f4;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .course-card img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  }
+  
+  .course-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .course-card p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .course-card button {
+    background-color: #fff;
+    color: #333;
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .testimonials {
+    background-color: #f9f9f9;
+    padding: 80px 20px;
+    text-align: center;
+  }
+  
+  .testimonials h2 {
+    font-size: 48px;
+    margin-bottom: 40px;
+  }
+  
+  .testimonial-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+  }
+  
+  .testimonial-card {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .testimonial-card p {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .testimonial-author {
+    font-size: 16px;
+    font-style:
+}
+
+.testimonial-author span {
+font-weight: bold;
+}
+
+.call-to-action {
+background-color: #333;
+color: #fff;
+padding: 80px 20px;
+text-align: center;
+}
+
+.call-to-action h2 {
+font-size: 48px;
+margin-bottom: 40px;
+}
+
+.call-to-action p {
+font-size: 24px;
+margin-bottom: 40px;
+}
+
+.call-to-action button {
+background-color: #fff;
+color: #333;
+font-size: 24px;
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+footer {
+background-color: #333;
+color: #fff;
+padding: 20px;
+text-align: center;
+}
+
+footer p {
+font-size: 16px;
+margin-bottom: 10px;
+}
+
+footer a {
+color: #fff;
+text-decoration: none;
+}
+
+@media (max-width: 768px) {
+.hero {
+height: 400px;
+}
+
+.hero h1 {
+font-size: 36px;
+}
+
+.hero p {
+font-size: 18px;
+}
+
+.featured-courses h2 {
+font-size: 36px;
+}
+
+.course-cards {
+flex-direction: column;
+}
+
+.course-card {
+margin-bottom: 40px;
+}
+
+.testimonials h2 {
+font-size: 36px;
+}
+
+.testimonial-cards {
+flex-direction: column;
+}
+
+.testimonial-card {
+margin-bottom: 40px;
+}
+
+.call-to-action h2 {
+font-size: 36px;
+}
+
+.call-to-action p {
+font-size: 18px;
+}
+
+.call-to-action button {
+font-size: 20px;
+padding: 8px 16px;
+}
+}
+  
